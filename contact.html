@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联系我们 - 湛江恒华科技有限公司</title>
+  <meta name="description" content="联系湛江恒华科技有限公司，获取智慧城市、企业数字化、软件定制开发等相关咨询与合作信息。" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="logo-henghua.svg" alt="湛江恒华科技有限公司 Logo" class="logo-img" />
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <button class="nav-toggle" aria-label="打开导航">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">首页</a></li>
+          <li><a class="nav-link" href="about.html">关于我们</a></li>
+          <li><a class="nav-link" href="services.html">产品与服务</a></li>
+          <li><a class="nav-link" href="solutions.html">解决方案</a></li>
+          <li><a class="nav-link active" href="contact.html">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>联系我们</h1>
+        <p>欢迎与湛江恒华科技取得联系，我们期待与您在数字化转型之路上携手同行。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container two-cols">
+        <div>
+          <div class="section-icon">
+            <img src="icon-contact.svg" alt="联系方式图标" />
+          </div>
+          <h2>联系方式</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="label">公司名称</span>
+              <span class="value">湛江恒华科技有限公司</span>
+            </li>
+            <li>
+              <span class="label">联系电话</span>
+              <span class="value">0759-xxxxxxx（示例，可自行替换）</span>
+            </li>
+            <li>
+              <span class="label">联系邮箱</span>
+              <span class="value">contact@henghua-tech.com</span>
+            </li>
+            <li>
+              <span class="label">公司地址</span>
+              <span class="value">广东省湛江市（示例地址，可根据实际调整）</span>
+            </li>
+            <li>
+              <span class="label">服务时间</span>
+              <span class="value">工作日 09:00 - 18:00</span>
+            </li>
+          </ul>
+
+          <div class="info-panel">
+            <h3>合作方式</h3>
+            <p>若您有项目需求、合作意向或想进一步了解恒华科技的解决方案，欢迎通过电话、邮箱或表单联系我们。</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-icon">
+            <img src="icon-service.svg" alt="在线留言图标" />
+          </div>
+          <h2>在线留言</h2>
+          <p>填写以下信息，我们会在 1 个工作日内与您取得联系。（表单为前端示例，如需真实提交可接入后端接口）</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <label for="name">您的姓名</label>
+              <input type="text" id="name" name="name" placeholder="请输入您的姓名" required />
+            </div>
+            <div class="form-row">
+              <label for="company">公司/单位名称</label>
+              <input type="text" id="company" name="company" placeholder="请输入公司或单位名称" />
+            </div>
+            <div class="form-row">
+              <label for="phone">联系电话</label>
+              <input type="tel" id="phone" name="phone" placeholder="便于我们与您取得联系" required />
+            </div>
+            <div class="form-row">
+              <label for="email">电子邮箱</label>
+              <input type="email" id="email" name="email" placeholder="用于接收方案与文档（选填）" />
+            </div>
+            <div class="form-row">
+              <label for="topic">需求类型</label>
+              <select id="topic" name="topic">
+                <option value="consult">项目咨询</option>
+                <option value="solution">方案合作</option>
+                <option value="custom">定制开发</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">需求简介</label>
+              <textarea id="message" name="message" rows="4" placeholder="请简要描述您的项目背景、当前痛点和目标"></textarea>
+            </div>
+            <button type="submit" class="btn primary">提交信息</button>
+            <p class="form-tip">* 本表单仅作展示使用，不会真实发送数据。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-highlight">
+      <div class="container section-header">
+        <div class="section-icon">
+          <img src="icon-city.svg" alt="来访路线图标" />
+        </div>
+        <h2>来访路线（可根据实际补充）</h2>
+        <p>可在此区域嵌入在线地图或文字说明，如高德/百度地图嵌入代码。</p>
+      </div>
+      <div class="container">
+        <div class="map-placeholder">
+          <p>此处为地图占位区域</p>
+          <p>如需接入真实地图，可在此替换为地图 iframe 或地图组件。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-about">
+        <h3>湛江恒华科技有限公司</h3>
+        <p>专注用技术推动城市与企业高质量发展，为客户构建安全、开放、可持续演进的数字底座。</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>产品与服务</h4>
+          <ul>
+            <li>智慧城市平台</li>
+            <li>企业管理系统</li>
+            <li>数据中台建设</li>
+            <li>软件定制开发</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>联系我们</h4>
+          <ul>
+            <li>电话：<span>0759-xxxxxxx</span></li>
+            <li>邮箱：<span>contact@henghua-tech.com</span></li>
+            <li>地址：<span>广东省湛江市（示例地址，可自行修改）</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© <span id="year"></span> 湛江恒华科技有限公司 保留所有权利</small>
+    </div>
+  </footer>
+</body>
+</html>
+
